@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>歐戀吉美甲 Orange Nail | 活力指尖首選</title>
+    <style>
+        :root {
+            --primary-orange: #fff3e0; /* 淺橘底色 */
+            --accent-orange: #ff9800;  /* 品牌橘色 */
+            --deep-orange: #e65100;    /* 深橘色文字 */
+            --text-dark: #5d4037;      /* 暖褐色文字 */
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', "Microsoft JhengHei", sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--primary-orange);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* 導航列 */
+        nav {
+            background: var(--white);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px rgba(255, 152, 0, 0.1);
+            z-index: 1000;
+        }
+
+        .logo { 
+            font-size: 1.6rem; 
+            font-weight: bold; 
+            color: var(--accent-orange);
+            letter-spacing: 1px;
+        }
+
+        /* Banner */
+        .hero {
+            height: 50vh;
+            background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), 
+                        url('https://images.unsplash.com/photo-1522335789183-b152203b622f?auto=format&fit=crop&q=80&w=1200') center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            text-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+        }
+
+        .container { max-width: 900px; margin: 2rem auto; padding: 0 20px; }
+
+        /* 價目表 */
+        .price-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 8px 30px rgba(255, 152, 0, 0.08);
+            border-left: 8px solid var(--accent-orange);
+        }
+
+        .price-item {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid #eee;
+            padding: 15px 0;
+            font-size: 1.1rem;
+        }
+
+        .price-item span:last-child {
+            font-weight: bold;
+            color: var(--deep-orange);
+        }
+
+        /* 作品集 */
+        .gallery-title { text-align: center; color: var(--deep-orange); margin-top: 3rem; }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin: 1.5rem 0;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .gallery img:hover { transform: translateY(-5px); }
+
+        /* 預約表單 */
+        .booking-form {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.05);
+        }
+
+        .form-group { margin-bottom: 1.2rem; }
+        label { display: block; margin-bottom: 8px; font-weight: bold; color: var(--deep-orange); }
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ffd180;
+            border-radius: 10px;
+            box-sizing: border-box;
+            background: #fffaf0;
+        }
+
+        button {
+            background: linear-gradient(45deg, var(--accent-orange), #ffb74d);
+            color: white;
+            border: none;
+            padding: 16px;
+            border-radius: 10px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-top: 10px;
+            box-shadow: 0 4px 15px rgba(255, 152, 0, 0.3);
+        }
+
+        button:hover { transform: scale(1.01); opacity: 0.9; }
+
+        footer { text-align: center; padding: 3rem; color: #a1887f; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">🍊 歐戀吉美甲 Orange Nail</div>
+        <div style="font-weight: 500;">專業保養．質感設計</div>
+    </nav>
+
+    <div class="hero">
+        <h1>讓歐戀吉為妳的生活增添一點甜</h1>
+        <p>專業日式凝膠 / 活力跳色設計 / 精緻手足保養</p>
+    </div>
+
+    <div class="container">
+        
+        <h2 class="gallery-title">熱門設計作品</h2>
+        <div class="gallery">
+            <img src="https://images.unsplash.com/photo-1632345031435-81979cd75139?w=500" alt="設計1">
+            <img src="https://images.unsplash.com/photo-1604654894610-df490668f602?w=500" alt="設計2">
+            <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=500" alt="設計3">
+        </div>
+
+        <div class="price-card">
+            <h2 style="text-align:center; margin-top:0;">Service Menu</h2>
+            <div class="price-item"><span>元氣單色/跳色 (手部)</span> <span>$850</span></div>
+            <div class="price-item"><span>歐戀吉限定設計款</span> <span>$1,299</span></div>
+            <div class="price-item"><span>晶亮貓眼凝膠</span> <span>$1,100</span></div>
+            <div class="price-item"><span>溫和卸甲 (續作)</span> <span>$200</span></div>
+            <div class="price-item"><span>蜜糖足部深層保養</span> <span>$1,600</span></div>
+        </div>
+
+        <div class="booking-form">
+            <h2 style="text-align:center; color: var(--accent-orange);">立即預約您的美甲時段</h2>
+            <form onsubmit="event.preventDefault(); alert('預約資訊已送出！歐戀吉會盡快聯絡您 🍊');">
+                <div class="form-group">
+                    <label>顧客姓名</label>
+                    <input type="text" placeholder="請輸入您的稱呼" required>
+                </div>
+                <div class="form-group">
+                    <label>聯絡電話</label>
+                    <input type="tel" placeholder="09XX-XXX-XXX" required>
+                </div>
+                <div class="form-group">
+                    <label>預約日期</label>
+                    <input type="date" required>
+                </div>
+                <div class="form-group">
+                    <label>欲預約時段</label>
+                    <select>
+                        <option>11:00 (早鳥優惠)</option>
+                        <option>14:00</option>
+                        <option>16:30</option>
+                        <option>19:00</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>服務內容</label>
+                    <select>
+                        <option>歐戀吉限定設計</option>
+                        <option>元氣單色/跳色</option>
+                        <option>貓眼/法式</option>
+                        <option>足部深層保養</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>備註 (如：需額外卸甲、指定款式)</label>
+                    <textarea rows="3" placeholder="有任何想法都歡迎留言給我們！"></textarea>
+                </div>
+                <button type="submit">確認預約 🍊</button>
+            </form>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>📍 店址：預約確認後提供完整地址</p>
+        <p>&copy; 2026 歐戀吉美甲 Orange Nail Studio. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
